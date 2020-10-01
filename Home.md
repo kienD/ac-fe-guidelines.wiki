@@ -7,7 +7,7 @@ Our project generally adheres to the [Liferay Frontend Guidelines](https://githu
 
 
 
-- [Javascript|Typescript](./javascript.md)
+- [Javascript|Typescript](Javascript/Typescript)
 - [Unit Testing](./testing.md)
 - [Language Keys](./languageKeys.md)
 - [CSS](./css.md)
