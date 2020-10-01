@@ -8,6 +8,6 @@ Our project generally adheres to the [Liferay Frontend Guidelines](https://githu
 
 
 - [Javascript|Typescript](Javascript-Typescript)
-- [Unit Testing](./testing.md)
-- [Language Keys](./languageKeys.md)
-- [CSS](./css.md)
+- [Unit Testing](Testing)
+- [Language Keys](Language-Keys)
+- [CSS](CSS)
